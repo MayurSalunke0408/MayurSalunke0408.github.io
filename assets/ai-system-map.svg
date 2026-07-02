@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-labelledby="title desc">
+  <title id="title">AI workflow system map</title>
+  <desc id="desc">A professional workflow graphic showing agent planning, retrieval, graph reasoning, and deployment.</desc>
+  <rect width="760" height="760" rx="34" fill="#ffffff"/>
+  <rect x="34" y="34" width="692" height="692" rx="26" fill="#f7f3ea" stroke="#d9dfdc" stroke-width="2"/>
+  <path d="M138 187 C238 88 521 90 624 197" fill="none" stroke="#c6862f" stroke-width="8" stroke-linecap="round"/>
+  <path d="M624 574 C504 681 256 677 138 573" fill="none" stroke="#245e9f" stroke-width="8" stroke-linecap="round"/>
+  <path d="M132 214 C78 329 78 437 132 544" fill="none" stroke="#047c78" stroke-width="8" stroke-linecap="round"/>
+  <path d="M628 215 C682 328 682 438 628 544" fill="none" stroke="#c95745" stroke-width="8" stroke-linecap="round"/>
+
+  <g fill="#ffffff" stroke="#172026" stroke-width="2">
+    <rect x="270" y="86" width="220" height="112" rx="18"/>
+    <rect x="92" y="277" width="194" height="122" rx="18"/>
+    <rect x="474" y="277" width="194" height="122" rx="18"/>
+    <rect x="269" y="554" width="222" height="120" rx="18"/>
+  </g>
+
+  <g fill="none" stroke="#172026" stroke-width="3" stroke-linecap="round">
+    <path d="M380 198 V250"/>
+    <path d="M286 338 H350"/>
+    <path d="M410 338 H474"/>
+    <path d="M380 399 V554"/>
+    <path d="M350 250 C316 253 294 267 276 292"/>
+    <path d="M410 250 C444 253 466 267 484 292"/>
+  </g>
+
+  <g>
+    <circle cx="380" cy="338" r="73" fill="#172026"/>
+    <circle cx="380" cy="338" r="46" fill="#047c78"/>
+    <circle cx="380" cy="338" r="18" fill="#ffffff"/>
+    <path d="M380 265 V294 M380 382 V411 M307 338 H336 M424 338 H453 M329 287 L350 308 M410 368 L431 389 M431 287 L410 308 M350 368 L329 389" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <text x="380" y="132" fill="#172026" font-size="22" font-weight="800">Agent Planner</text>
+    <text x="380" y="162" fill="#5b6871" font-size="16">goals | tools | memory</text>
+
+    <text x="189" y="326" fill="#172026" font-size="21" font-weight="800">Hybrid RAG</text>
+    <text x="189" y="356" fill="#5b6871" font-size="16">vectors | search</text>
+
+    <text x="571" y="326" fill="#172026" font-size="21" font-weight="800">GraphRAG</text>
+    <text x="571" y="356" fill="#5b6871" font-size="16">entities | relations</text>
+
+    <text x="380" y="604" fill="#172026" font-size="22" font-weight="800">Deployment</text>
+    <text x="380" y="634" fill="#5b6871" font-size="16">AWS | Docker | MLflow</text>
+  </g>
+
+  <g fill="#172026">
+    <circle cx="138" cy="187" r="9"/>
+    <circle cx="624" cy="197" r="9"/>
+    <circle cx="138" cy="573" r="9"/>
+    <circle cx="624" cy="574" r="9"/>
+  </g>
+
+  <g fill="#ffffff" stroke="#172026" stroke-width="2">
+    <circle cx="173" cy="513" r="19"/>
+    <circle cx="221" cy="492" r="13"/>
+    <circle cx="588" cy="513" r="19"/>
+    <circle cx="539" cy="492" r="13"/>
+  </g>
+</svg>
